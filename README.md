@@ -1,2 +1,3 @@
-# typora2pdf
-PDF export from Typora markdown files
+# md-versionning
+Creating different markdowns from one source markdown document
+
